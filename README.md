@@ -1,27 +1,41 @@
-# Awesome-Contractor-Misclassification-Protection
-# Awesome-Contractor-Misclassification-Protection
+![Awesome Contractor Misclassification Protection](assets/banner.svg)
 
-## Top Contractor Misclassification Protection Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Liability Transfer, Compliance Guardrails & Self-Hosted Classification Tooling*  
-**Last updated: March 2026**
+# 🛡️ Awesome Contractor Misclassification Protection
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Contractor Misclassification Protection**. These tools help organizations hire independent contractors without absorbing the legal and financial risk of misclassification—covering everything from full-service Contractor of Record (COR) models that legally assume liability to compliance platforms with indemnity coverage and open-source classification skills that run jurisdiction tests before engagement.
+> **Curated List of Contractor of Record (COR) SaaS Platforms, Indemnity Coverage & Open-Source Worker Classification Tooling**  
+> *Focused on Misclassification Liability Transfer, Global Compliance Guardrails & Jurisdiction-Aware Classification*  
+> **Last updated: March 2026**
 
-**Examples** include Deel Shield, Remote Contractor Management Plus, Oyster Shell, Papaya Global, Rippling COR, and Claude for Legal's Worker Classification skill (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Contractor Misclassification Protection**. These tools help organizations hire independent contractors globally without absorbing the legal and financial risk of worker misclassification—covering **Contractor of Record (COR)** and **Agent of Record (AOR)** models that legally assume liability, **indemnity coverage** platforms, and **open-source worker classification skills** that run jurisdiction tests (such as the **IRS Common-Law Test**, **State ABC Test**, **FLSA Economic-Realities Test**, and **UK IR35**) before engagement.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted contractor classification, open-source legal compliance tooling, and community-driven risk assessment—ideal for organizations seeking to understand their misclassification exposure before engaging commercial platforms that transfer liability. The open-source landscape is genuinely nascent: **Claude for Legal's Worker Classification skill** provides a structured, jurisdiction-aware classification framework , while most protection remains a commercial service because liability transfer cannot be open-sourced.
+**Examples** include Deel Shield, Rippling Contractor of Record, Papaya Global, Remote Contractor Management Plus, Oyster Shell, and Anthropic's Claude for Legal Worker Classification skill.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+---
+
+## 🌐 Sector Overview & Market Dynamics
+
+The global **Employer of Record (EOR) & Contractor of Record (COR)** compliance market is estimated at **$5.35 billion to $6.97 billion in 2026** (growing at roughly **6.5%–10.5% CAGR**), driven by stricter cross-border enforcement of independent contractor misclassification laws. The sector exhibits **medium concentration**: a consolidated top tier of heavily funded global platforms (Deel, Rippling, Papaya Global, Remote) commands significant enterprise share, while a fragmented long tail of regional payroll aggregators and local compliance specialists serves country-specific needs.
+
+---
+
+## 💼 SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,35 +45,58 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Remote Contractor Management Plus](https://remote.com/)** | **Tiered indemnity coverage with explicit limits.** Covers up to $100K per contractor and $1M per client, with AI-powered misclassification tools. | Contractor Mgmt Plus: **$99/contractor/mo**; Standard Contractor: **$29/contractor/mo**; COR (uncapped): from **$497/contractor/mo** | **30-day free trial** for contractor management tools (billing starts after 30 days per active contractor) | **$3.0B valuation** (ARR >$300M) |
 | **[Oyster Shell](https://www.oysterhr.com/)** | **Misclassification protection with defined claim limits.** Covers claims/losses up to $50K per individual claim and $500K aggregate per customer. | Contractor Mgmt: **$29/contractor/mo** + Oyster Shell add-on; EOR: **$599–$699/employee/mo** | **30-day free trial** for Contractor Management across 180+ countries | **$1.2B valuation** (Est. revenue ~$96M–$115M) |
 
-## Open-Source GitHub Projects
+---
 
-- **[Claude for Legal – Worker Classification Skill](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)**  
-  **The most structured open-source framework for pre-engagement misclassification analysis.** **Part of Anthropic's claude-for-legal repository** . **Prospective-only hard gate**: if the engagement already exists in any form, the skill stops and directs to counsel—**existing arrangements are privileged analysis, not a tool exercise** . **Jurisdiction-aware tests**: walks the applicable classification tests (ABC test, economic-realities test, common-law right-to-control, hybrid, or purpose-specific statutory test) and flags where different purposes (federal payroll tax, FLSA, state wage/hour, unemployment, workers' comp) yield different answers . **Classification output**: states the most accurate classification (IC, Employee, Vendor/SOW, Staffing Agency) and explicitly flags gaps between intended structure and what facts support . **Citation verification**: tags citations with `verify` for higher fabrication risk . **Best for legal teams and operations leaders** wanting a rigorous, documented classification analysis **before** engaging a contractor—not a substitute for counsel, but a structured way to surface risk early.
+## 🛠️ Open-Source GitHub Projects
 
-- **No open-source liability transfer exists** — **Contractor of Record is inherently a regulated financial and legal service** that requires a licensed entity in each jurisdiction to employ workers and absorb liability. No open-source project can provide this because liability assumption requires capital reserves, legal entities, and regulatory compliance that cannot be replicated by software alone.
+> **Note on Open-Source vs. Liability Transfer:** No open-source project can replace regulated COR/AOR liability transfer, which requires licensed legal entities and capital reserves. Open-source tools focus on **pre-engagement worker classification analysis, HR/payroll recordkeeping, and legal risk assessment**.
 
-### Additional Strong Open-Source Options
+- **[anthropics/claude-for-legal (Worker Classification Skill)](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)** [![GitHub stars](https://img.shields.io/github/stars/anthropics/claude-for-legal?style=social&color=white)](https://github.com/anthropics/claude-for-legal/stargazers)  
+  **Structured open-source framework for pre-engagement misclassification analysis.** Features a prospective-only hard gate, jurisdiction-aware tests (ABC test, economic-realities test, common-law right-to-control, hybrid/statutory tests), and citation verification flags before engaging a contractor.
 
-- **Safeguard Global Worker Classification Tool** — **Not open-source**, but Safeguard Global offers a free classification assessment tool to help determine whether a situation requires a full employee . Best as a reference for the factors that matter in classification decisions.
+- **[frappe/hrms](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Open-source HR & payroll software built on the Frappe Framework.** Covers the full worker lifecycle, attendance, expense claims, and structured compliance records to help organizations maintain clear documentation separating employees and contractors.
 
-**Frameworks for building custom systems**: The open-source path to misclassification protection is **analysis before engagement, not liability transfer**. Use **Claude for Legal's Worker Classification skill** to run jurisdiction tests and document your classification rationale before signing a contractor agreement. If risk exposure remains unacceptable after analysis, commercial COR services (Deel, Remote, Papaya) are the only way to transfer liability—no open-source alternative exists because liability assumption requires regulated legal entities and capital reserves.
+- **[horilla-opensource/horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  **Free, self-hosted Django HRIS.** Provides onboarding, leave, attendance, and payroll management modules for organizations building internal workforce governance.
 
-## How to Contribute
+- **[GirrajMaheshwari/Legal-Analytics-project---Court-misclassification](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification)** [![GitHub stars](https://img.shields.io/github/stars/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification?style=social&color=white)](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification/stargazers)  
+  **Legal analytics & ML project analyzing court misclassification rulings.** Uses text mining and machine learning on judicial opinions where employee vs. independent contractor status is disputed.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Contractor misclassification carries severe legal and financial penalties including back taxes, unpaid benefits, fines, and reputational damage [citation:5][citation:13]. **Misclassification is determined by the reality of the working relationship, not the contract**—regulators look at control over schedule, equipment, exclusivity, and integration [citation:4][citation:8]. **No tool or contract template eliminates this risk**; only liability transfer through a regulated COR/AOR service does.
-- **Commercial protection pricing varies significantly.** **Deel Shield charges $325/contractor/month** for total liability transfer . **Remote's Plus tier at $99/contractor/month** caps indemnity at **$100K per contractor and $1M per client**; uncapped coverage requires COR at **$497+/month** . **Oyster Shell covers up to $50K per claim and $500K aggregate** . **Papaya's COR starts at $199/contractor/month** . **No open-source project can replace COR liability transfer**—Claude for Legal's skill provides analysis, not protection. **Validate whether you need analysis (open-source), capped indemnity (Remote Plus, Oyster Shell), or uncapped liability transfer (Deel Shield, Remote COR, Papaya COR)** before committing.
+- **[openaccountants/deel-contractor-demo](https://github.com/openaccountants/deel-contractor-demo)** [![GitHub stars](https://img.shields.io/github/stars/openaccountants/deel-contractor-demo?style=social&color=white)](https://github.com/openaccountants/deel-contractor-demo/stargazers)  
+  **Global contractor tax & misclassification signal evaluator.** Demonstrates evaluating Permanent Establishment (PE) exposure, W-9/W-8BEN compliance, and misclassification risk signals.
 
 ---
 
-**Made for operations leaders, legal teams, and organizations managing global contractor risk.**  
-Let's make contractor misclassification protection more transparent, documented, and risk-aware.
+## 🤝 How to Contribute
+
+1. Fork the repository.
+2. Add or edit entries in `README.md` (follow the existing table/list format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a Pull Request with a short explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive, not legal advice, and not an endorsement.
+- Contractor misclassification carries severe legal and financial penalties including back taxes, unpaid benefits, fines, and reputational damage. **Misclassification is determined by the reality of the working relationship, not the contract**—regulators look at control over schedule, equipment, exclusivity, and integration.
+- **Validate whether you need pre-engagement analysis (open-source), capped indemnity (Remote Plus, Oyster Shell), or uncapped liability transfer (Deel Shield, Remote COR, Papaya COR)** before committing.
+
+---
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Contractor-Misclassification-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Contractor-Misclassification-Protection&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Contractor Misclassification Protection**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your legal, HR, and operations teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+**Made for operations leaders, legal teams, and organizations managing global contractor risk.**

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Contractor Misclassification Protection Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Background Orbs -->
+  <circle cx="220" cy="80" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="11s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Flow Lines (Background Layer) -->
+  <path d="M 0 265 Q 300 225 600 265 T 1200 265" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 55 Q 350 95 700 55 T 1200 55" fill="none" stroke="#a855f7" stroke-opacity="0.15" stroke-width="2" stroke-dasharray="8 12">
+    <animate attributeName="stroke-dashoffset" from="0" to="40" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Shield Icon (Left Accent, Behind/Beside Text) -->
+  <g transform="translate(76, 98)" opacity="0.9">
+    <path d="M 48 4 L 88 20 V 54 C 88 82 70 104 48 114 C 26 104 8 82 8 54 V 20 L 48 4 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="3" />
+    <path d="M 32 58 L 44 70 L 66 44" fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="195" y="138" font-size="36" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Contractor Misclassification Protection
+    </text>
+    <rect x="195" y="156" width="140" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="195" y="192" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated Ecosystem of Contractor of Record (COR), Indemnity &amp; Open-Source Classification Tools
+    </text>
+    <text x="195" y="224" font-size="14" font-weight="400" fill="#94a3b8">
+      Liability Transfer • Compliance Guardrails • Jurisdiction-Aware Worker Classification
+    </text>
+  </g>
+</svg>
