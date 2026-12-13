@@ -23,20 +23,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Deel Shield (Contractor of Record)](https://www.deel.com/)**  
-  **The most comprehensive misclassification liability transfer.** **Deel Shield legally hires contractors on your behalf**, creates compliant agreements, and **assumes total liability** in the event of misclassification claims . **Contractor of Record pricing: $325 per contractor per month** for Deel assuming the risk . **Misclassification assessments** and localized contracts across 150+ countries included . Best for organizations wanting complete risk transfer without retaining any exposure.
-
-- **[Remote Contractor Management Plus](https://remote.com/)**  
-  **Tiered indemnity coverage with explicit limits.** **Contractor Management Plus: $99 per contractor/month** provides **indemnity coverage up to $100,000 per contractor and $1 million per client** for misclassification penalties . **Contractor of Record: from $497 per contractor/month** with **uncapped indemnity** and Remote directly engaging the contractor . **AI-powered misclassification tools** included . Best for organizations wanting to choose how much risk to retain versus transfer with transparent coverage limits.
-
-- **[Oyster Shell](https://www.oysterhr.com/)**  
-  **Misclassification protection with defined claim limits.** **Oyster Shell covers claims or losses up to $50,000 per individual claim with an aggregate limit of $500,000 per customer** . Available for new and existing eligible contractors on the Oyster platform . Best for organizations wanting a lower-cost protection layer with clear caps.
-
-- **[Papaya Global](https://www.papaya.com/)**  
-  **Agent of Record model that assumes misclassification liability.** **Contractor of Record: from $199 per contractor per month** with contracts, payments, and liability coverage . Papaya's **AOR model properly shields misclassification risk** and enables transition to EOR when reclassification is needed . **Contractor solution: from $5 per contractor/month** for self-managed compliance without liability transfer . Best for organizations wanting liability transfer at a lower price point than Deel or Remote COR.
-
-- **[Rippling Contractor of Record](https://www.rippling.com/)**  
-  **COR service integrated into Rippling's unified HR platform.** Rippling **mitigates worker misclassification risk** through its COR service . Positioned for organizations already using Rippling for HR and IT who want contractor protection without a separate vendor.
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Deel Shield (Contractor of Record)](https://www.deel.com/)** | **Comprehensive misclassification liability transfer.** Deel legally hires contractors on your behalf, creates compliant agreements, and assumes total liability across 150+ countries. | **$325/contractor/mo** (COR); Standard Contractor Mgmt: **$49/contractor/mo**; Deel HR Core: **$5/employee/mo** | No standard free trial for COR/contractors; **Deel HR Core** & **Deel IT Essentials** have $0 base software fee for small teams | **$17.3B valuation** (ARR >$1.5B) |
+| **[Rippling Contractor of Record](https://www.rippling.com/)** | **COR service integrated into Rippling's unified HR/IT platform.** Mitigates worker misclassification risk for organizations already using Rippling. | Core platform starts at **$8–$10/employee/mo** + base fee; EOR from **$499–$599/employee/mo**; COR quoted custom | No general self-serve free trial; **14-day trial** on standalone IT modules; up to **6 months free** for eligible VC-backed startups | **$16.8B valuation** (ARR >$1B) |
+| **[Papaya Global](https://www.papaya.com/)** | **Agent of Record (AOR) model assuming misclassification liability.** Includes contracts, payments, and transition to EOR when needed. | COR from **$199/contractor/mo**; Self-managed contractor from **$5/contractor/mo**; Payroll Plus from **$29/employee/mo**; EOR **$499–$770/employee/mo** | No free trial or free tier (custom enterprise onboarding; free online cost calculators available) | **$3.7B valuation** (Revenue ~$145M–$200M) |
+| **[Remote Contractor Management Plus](https://remote.com/)** | **Tiered indemnity coverage with explicit limits.** Covers up to $100K per contractor and $1M per client, with AI-powered misclassification tools. | Contractor Mgmt Plus: **$99/contractor/mo**; Standard Contractor: **$29/contractor/mo**; COR (uncapped): from **$497/contractor/mo** | **30-day free trial** for contractor management tools (billing starts after 30 days per active contractor) | **$3.0B valuation** (ARR >$300M) |
+| **[Oyster Shell](https://www.oysterhr.com/)** | **Misclassification protection with defined claim limits.** Covers claims/losses up to $50K per individual claim and $500K aggregate per customer. | Contractor Mgmt: **$29/contractor/mo** + Oyster Shell add-on; EOR: **$599–$699/employee/mo** | **30-day free trial** for Contractor Management across 180+ countries | **$1.2B valuation** (Est. revenue ~$96M–$115M) |
 
 ## Open-Source GitHub Projects
 
