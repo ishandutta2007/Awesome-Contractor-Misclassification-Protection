@@ -51,19 +51,19 @@ The global **Employer of Record (EOR) & Contractor of Record (COR)** compliance 
 
 > **Note on Open-Source vs. Liability Transfer:** No open-source project can replace regulated COR/AOR liability transfer, which requires licensed legal entities and capital reserves. Open-source tools focus on **pre-engagement worker classification analysis, HR/payroll recordkeeping, and legal risk assessment**.
 
-- **[anthropics/claude-for-legal (Worker Classification Skill)](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)** [![GitHub stars](https://img.shields.io/github/stars/anthropics/claude-for-legal?style=social&color=white)](https://github.com/anthropics/claude-for-legal/stargazers)  
+- **[anthropics/claude-for-legal (Worker Classification Skill)](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)** [![GitHub_Stars](https://img.shields.io/github/stars/anthropics/claude-for-legal?style=social&color=white)](https://github.com/anthropics/claude-for-legal/stargazers)  
   **Structured open-source framework for pre-engagement misclassification analysis.** Features a prospective-only hard gate, jurisdiction-aware tests (ABC test, economic-realities test, common-law right-to-control, hybrid/statutory tests), and citation verification flags before engaging a contractor.
 
-- **[frappe/hrms](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[frappe/hrms](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Open-source HR & payroll software built on the Frappe Framework.** Covers the full worker lifecycle, attendance, expense claims, and structured compliance records to help organizations maintain clear documentation separating employees and contractors.
 
-- **[horilla-opensource/horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[horilla-opensource/horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   **Free, self-hosted Django HRIS.** Provides onboarding, leave, attendance, and payroll management modules for organizations building internal workforce governance.
 
-- **[GirrajMaheshwari/Legal-Analytics-project---Court-misclassification](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification)** [![GitHub stars](https://img.shields.io/github/stars/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification?style=social&color=white)](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification/stargazers)  
+- **[GirrajMaheshwari/Legal-Analytics-project---Court-misclassification](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification)** [![GitHub_Stars](https://img.shields.io/github/stars/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification?style=social&color=white)](https://github.com/GirrajMaheshwari/Legal-Analytics-project---Court-misclassification/stargazers)  
   **Legal analytics & ML project analyzing court misclassification rulings.** Uses text mining and machine learning on judicial opinions where employee vs. independent contractor status is disputed.
 
-- **[openaccountants/deel-contractor-demo](https://github.com/openaccountants/deel-contractor-demo)** [![GitHub stars](https://img.shields.io/github/stars/openaccountants/deel-contractor-demo?style=social&color=white)](https://github.com/openaccountants/deel-contractor-demo/stargazers)  
+- **[openaccountants/deel-contractor-demo](https://github.com/openaccountants/deel-contractor-demo)** [![GitHub_Stars](https://img.shields.io/github/stars/openaccountants/deel-contractor-demo?style=social&color=white)](https://github.com/openaccountants/deel-contractor-demo/stargazers)  
   **Global contractor tax & misclassification signal evaluator.** Demonstrates evaluating Permanent Establishment (PE) exposure, W-9/W-8BEN compliance, and misclassification risk signals.
 
 ---
