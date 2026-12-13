@@ -1,7 +1,7 @@
 # Awesome-Contractor-Misclassification-Protection
 # Awesome-Contractor-Misclassification-Protection
 
-# Top Contractor Misclassification Protection Ecosystem
+## Top Contractor Misclassification Protection Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Liability Transfer, Compliance Guardrails & Self-Hosted Classification Tooling*  
